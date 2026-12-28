@@ -36,7 +36,7 @@ export function OverviewTab({ onNavigate }) {
           </h1>
           <p className="mt-2 max-w-2xl text-sm text-[#42546E]">
             Interactive tools built alongside Optimum&rsquo;s public docs: estimate Signal feed break-even,
-            model mump2p validator uplift, and visualize 12s slot propagation.
+            model mump2p validator uplift and visualize 12s slot propagation.
           </p>
         </div>
         <div className="flex flex-wrap items-center gap-4 font-mono text-[11px] text-[#51617A] shrink-0">
@@ -277,7 +277,7 @@ export function OverviewTab({ onNavigate }) {
                   {OPTIMUM_META.builderHandle}
                 </a>{' '}
                 for the @get_optimum community. Everything here fills gaps not on getoptimum.xyz: calculators,
-                visual propagation models, sidecar config templates, and shareable contributor cards.
+                visual propagation models, sidecar config templates and shareable contributor cards.
                 Simulated streams are labeled inline; no native token or airdrop is implied.
               </p>
             </div>

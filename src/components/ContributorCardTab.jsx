@@ -580,7 +580,7 @@ export function ContributorCardTab({ importedStat }) {
     `**Linearis | Optimum RLNC Workbench: Community Contribution**`,
     `Handle: ${discordHandle} | Track: **${role.label}** (\`${serialId}\`)`,
     `Highlight: **${statLine}**`,
-    `Built interactive Signal feed break-even + mump2p validator uplift calculators, 12s slot timeline, and sidecar CLI generator for @get_optimum.`,
+    `Built interactive Signal feed break-even + mump2p validator uplift calculators, 12s slot timeline and sidecar CLI generator for @get_optimum.`,
     `Feedback welcome!`,
   ].join('\n')
 
