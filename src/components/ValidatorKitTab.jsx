@@ -89,7 +89,7 @@ export function ValidatorKitTab({ onExportStat }) {
 
       {/* Calculator + Results */}
       <div className="grid gap-px bg-[#0B1220]/10 border border-[#0B1220]/10 lg:grid-cols-12">
-        <div className="bg-white/75 backdrop-blur-xl p-6 sm:p-8 lg:col-span-7 space-y-6">
+        <div className="cloud-card p-6 sm:p-8 lg:col-span-7 space-y-6">
           <div className="flex items-center justify-between">
             <h2 className="font-[var(--font-display)] text-lg font-semibold text-[#0B1220]">
               Validator Boost Estimator
