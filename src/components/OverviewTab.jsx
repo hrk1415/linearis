@@ -31,8 +31,8 @@ export function OverviewTab({ onNavigate }) {
       {/* Compact Utility Title Strip */}
       <section className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between border-b border-[#0B1220]/10 pb-6">
         <div>
-          <h1 className="font-[var(--font-display)] text-2xl sm:text-4xl font-semibold tracking-[-0.03em] text-[#0B1220]">
-            Linearis · Optimum RLNC Workbench
+          <h1 className="hero-iridescent-title inline-block text-2xl sm:text-4xl font-bold tracking-[-0.03em]">
+            Linearis - Optimum RLNC Workbench
           </h1>
           <p className="mt-2 max-w-2xl text-sm text-[#42546E]">
             Interactive tools built alongside Optimum&rsquo;s public docs to estimate Signal feed break-even,
