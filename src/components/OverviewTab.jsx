@@ -35,7 +35,7 @@ export function OverviewTab({ onNavigate }) {
             Linearis · Optimum RLNC Workbench
           </h1>
           <p className="mt-2 max-w-2xl text-sm text-[#42546E]">
-            Interactive tools built alongside Optimum&rsquo;s public docs: estimate Signal feed break-even,
+            Interactive tools built alongside Optimum&rsquo;s public docs to estimate Signal feed break-even,
             model mump2p validator uplift and visualize 12s slot propagation.
           </p>
         </div>
