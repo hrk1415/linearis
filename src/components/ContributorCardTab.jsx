@@ -605,7 +605,7 @@ export function ContributorCardTab({ importedStat }) {
           <span className="h-1.5 w-1.5 bg-[#1E50A2]" />
           Community Showcase · Collectible Pass
         </div>
-        <h1 className="mt-2 font-[var(--font-display)] text-3xl sm:text-4xl font-semibold tracking-[-0.03em] text-[#0B1220]">
+        <h1 className="mt-2 hero-iridescent-title inline-block text-3xl sm:text-4xl font-bold tracking-[-0.03em]">
           Export your Optimum Contributor Pass.
         </h1>
       </div>
