@@ -67,7 +67,7 @@ export default function App() {
                 </span>
               </div>
               <p className="mt-3 max-w-sm text-xs leading-relaxed text-[#42546E]">
-                Independent calculators and visual simulators referencing published Dec 2026
+                Independent calculators and visual simulators referencing published Jan 2027
                 benchmarks for{' '}
                 <a
                   href={OPTIMUM_META.xUrl}
@@ -128,7 +128,7 @@ export default function App() {
               >
                 {OPTIMUM_META.builderHandle}
               </a>{' '}
-              · metrics Dec 2026
+              · metrics Jan 2027
             </span>
             <span>Simulated streams labeled inline · no wallet required</span>
           </div>

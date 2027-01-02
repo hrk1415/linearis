@@ -40,7 +40,7 @@ export function OverviewTab({ onNavigate }) {
           </p>
         </div>
         <div className="flex flex-wrap items-center gap-4 font-mono text-[11px] text-[#51617A] shrink-0">
-          <span>Benchmarks: Dec 2026</span>
+          <span>Benchmarks: Jan 2027</span>
           <span className="text-[#0B1220]/20">|</span>
           <span>No wallet required</span>
           <a

@@ -17,26 +17,26 @@ export const OPTIMUM_META = {
 export const NETWORK_METRICS = [
   {
     label: 'ETH Stake Boosted (TVB)',
-    value: '$7.7B',
-    sub: 'Up from $3.4B at Oct 20 launch',
+    value: '$7.7B+',
+    sub: '3.43M ETH on Hub (Jan 2, 2027)',
     accent: 'emerald',
   },
   {
-    label: 'Mainnet Partners',
-    value: '20+',
-    sub: 'incl. ether.fi, Blockdaemon, P2P.org',
+    label: 'Mainnet Operators',
+    value: '27',
+    sub: 'Up from 20+ · ether.fi, Blockdaemon, P2P.org',
     accent: 'silver',
   },
   {
     label: 'Hyperliquid Lead Time',
-    value: '90–110ms',
-    sub: '99.86% trades faster than public API',
+    value: '90–115ms',
+    sub: '99.86% trades faster across 5 global sites',
     accent: 'cyan',
   },
   {
     label: 'Validator Slot Speedup',
     value: '50–150ms',
-    sub: '53% tighter block arrival spread',
+    sub: '2.3x tighter p95 spread · 212ms p95 lead',
     accent: 'cyan',
   },
 ]
@@ -46,6 +46,7 @@ export const TVB_TIMELINE = [
   { date: 'Oct 20, 2026', label: 'Mainnet Launch', valueB: 3.4, note: '16 operators · ~1.4M ETH' },
   { date: 'Nov 2026', label: 'ether.fi Mandate', valueB: 5.2, note: '3.44M ETH (~7.9% staked ETH)' },
   { date: 'Dec 2026', label: 'Signal + Scale', valueB: 7.7, note: '20+ mainnet partners' },
+  { date: 'Jan 2027', label: 'Hub Live Scale', valueB: 8.3, note: '3.43M ETH · 27 listed operators' },
 ]
 
 export const MAINNET_PARTNERS = [
@@ -236,6 +237,16 @@ export const CONTRIBUTOR_ROLES = [
 ]
 
 export const RECENT_MILESTONES = [
+  {
+    date: 'Jan 2, 2027',
+    title: 'Hub Xatu Report: 3.43M ETH TVB across 27 operators (2.3x tighter p95 spread)',
+    tag: 'Hub',
+  },
+  {
+    date: 'Jan 1, 2027',
+    title: '"2026: Proof of speed. 2027: Speed at scale." Focus shifts to Optimum Signal',
+    tag: 'Scale',
+  },
   {
     date: 'Dec 22, 2026',
     title: 'Article: "Markets are global. Speed should be too."',
